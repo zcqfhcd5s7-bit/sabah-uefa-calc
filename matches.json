@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:22:05Z",
+  "updated": "2026-12-08T18:50:50Z",
   "source": "match.uefa.com v5",
   "matches": [
     {
@@ -264,13 +264,16 @@
       "comp": "UCL",
       "phase": "TOURNAMENT",
       "round": "League Phase",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "date": "2026-12-08T17:45:00Z",
       "home": "Villarreal",
       "homeId": "70691",
       "away": "Sabah",
       "awayId": "2609356",
-      "total": null,
+      "total": {
+        "away": 1,
+        "home": 2
+      },
       "agg": null,
       "aggWinnerId": null,
       "matchWinnerId": null
